@@ -11,6 +11,7 @@ import java.io.InputStreamReader;
 import reflang.AST.*;
 import reflang.parser.*;
 
+@SuppressWarnings("deprecation")
 public class Reader {
 	
 	public Program read() throws IOException {
